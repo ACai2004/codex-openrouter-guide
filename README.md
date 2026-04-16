@@ -34,6 +34,7 @@ codex --version
 访问网址：https://openrouter.ai/，进行注册；
 
 注册完成后，点击“Get API KEY”，进入此页面：
+<img width="2324" height="1133" alt="image" src="https://github.com/user-attachments/assets/e6bfef5c-1f18-43d4-8aab-55fc03f0d987" />
 
 
 
