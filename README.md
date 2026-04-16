@@ -44,7 +44,7 @@ codex --version
 
 在右侧选项栏中，选择“Credits”，进入到支付界面：
 
-
+<img width="1280" height="373" alt="image" src="https://github.com/user-attachments/assets/f335439d-9e15-4241-bb63-811c8ff78901" />
 
 确保“Use crypto”关闭，点击“Add Credits”，在弹窗最下方开启 “Use one-time payment methods”，支持支付宝、微信支付；
 
@@ -52,6 +52,7 @@ codex --version
 
 进入到当前用户的 .codex 文件夹中，这个样子：
 
+<img width="127" height="43" alt="image" src="https://github.com/user-attachments/assets/b8b8fe1f-98c0-4998-8bc1-18e0bcf239a8" />
 
 
 进入.codex文件夹后，打开 config.toml 配置文件，修改为这个样子：
@@ -95,4 +96,6 @@ $env:OPENROUTER_API_KEY
 codex
 ```
 
-输入对话内容，看看是否有回复：     
+输入对话内容，看看是否有回复：   
+<img width="1280" height="403" alt="image" src="https://github.com/user-attachments/assets/c34984e6-0064-4d81-9b36-337ddc3eeff6" />
+
